@@ -25,7 +25,7 @@ var (
 		version: "latest",
 		metadata: map[string]string{
 			"author": "Aide Family",
-			"email":  "1058165620@qq.com",
+			"email":  "developer@aide.family",
 		},
 		env:    "PREVIEW",
 		id:     id,
